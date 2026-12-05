@@ -1,0 +1,6 @@
+com\example\music\Model\MusicCourseEntity.class
+com\example\music\DAO\MusicCourseDAO.class
+com\example\music\Repository\MusicCourseRepository.class
+com\example\music\Controller\MusicCourseController.class
+com\example\music\Service\MusicCourseService.class
+com\example\music\MusicAcademyApplication.class
